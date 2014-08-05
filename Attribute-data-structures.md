@@ -11,12 +11,12 @@ Default value: "default"
 group: String
 
 /*  
-Defines the type of condition. 
+Defines the kind of condition. 
 Combined condition is used if no pre or post conditions are present. 
 It is a preguard and a postaction. If a pre/post conditon is created
 the combinedcondition will be treated as precondtion (should be converted )  
 */  
-type: preconditon | postcondition | resetcondition | combinedcondition
+kind: "preconditon" | "postcondition" | "resetcondition" | "combinedcondition"
 
 
 # StateVariables
