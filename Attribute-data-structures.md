@@ -12,11 +12,9 @@ group: String
 
 /*  
 Defines the kind of condition. 
-Combined condition is used if no pre or post conditions are present. 
-It is a preguard and a postaction. If a pre/post conditon is created
-the combinedcondition will be treated as precondtion (should be converted )  
+If no kind is defined,  it is used as a pre-guard and post action 
 */  
-kind: "preconditon" | "postcondition" | "resetcondition" | "combinedcondition"
+kind: "preconditon" | "postcondition" | "resetcondition" 
 
 
 # StateVariables
