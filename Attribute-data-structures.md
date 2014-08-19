@@ -1,3 +1,11 @@
+# Hierarchy:
+
+Things and operations will have a list of children:
+
+children: [ID, ID2, ..., IDn]
+
+
+
 # Condition:
 
 All Conditions should have:
