@@ -10,6 +10,14 @@
 
   - Möjlighet att välja en SPSpec som rot för en (hirarkisk)lista 
 
+* Relation identification, complete in both UI and Backend
+
+  - Snart klar, Kristofer
+
+* SOP Creation
+
+  - snart klar, Kristofer
+
 * Default layouts
 
   - Möjlighet att speca default layouter. Ev kopplat till en viss modelltyp. Även kopplat till möjligheten att refresha i browsern utan att fönster försvinner
