@@ -28,7 +28,9 @@ kind: "preconditon" | "postcondition" | "resetcondition"
 # Things
 
 Statevariable: {
+
 domain: [elements]  
 range: {start: Int, end: Int, step: Int}  
 boolean: Boolean
+
 }
