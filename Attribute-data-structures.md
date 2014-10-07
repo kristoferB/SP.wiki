@@ -25,8 +25,10 @@ If no kind is defined,  it is used as a pre-guard and post action
 kind: "preconditon" | "postcondition" | "resetcondition" 
 
 
-# StateVariables
+# Things
 
+Statevariable: {
 domain: [elements]  
 range: {start: Int, end: Int, step: Int}  
 boolean: Boolean
+}
