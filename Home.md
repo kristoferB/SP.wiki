@@ -3,23 +3,18 @@
 Här bör vi lägga in vårt REST API
 
 ### Condition:
+    conditions: ...
+    attributes {
+      group: String
+      kind: "preconditon" | "postcondition" | "resetcondition" 
+    }
 
-All Conditions should have:
-
-group: String
-
-kind: "preconditon" | "postcondition" | "resetcondition" 
-
-
-### Things
-
-statevariable: {
-
-domain: [elements]  
-range: {start: Int, end: Int, step: Int}  
-boolean: Boolean
-
-}
+### Things (We should probably change this)
+    statevariable: {
+      domain: [elements]  
+      range: {start: Int, end: Int, step: Int}  
+      boolean: Boolean
+    }
 
 
 #Backend
