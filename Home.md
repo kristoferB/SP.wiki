@@ -39,4 +39,5 @@ Predefined attributes in Request:
     val toModel: Boolean // if the result from the service should update the model
     val toBus: Boolean // if the result from the service should be forwarded out on the message bus
     val onlyResponse: Boolean // replies to the asker only when done (used when asking with ? )
-    val fillIDs: List[ID] // if exists, the items with these ids will be added to the ids list in the request
+    val fillIDs: List[ID] // if exists and ids is empty, the items with these ids will be added 
+                          // to the request.ids instead of the complete model
