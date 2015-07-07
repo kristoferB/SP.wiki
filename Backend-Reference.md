@@ -1,6 +1,4 @@
-#Backend
-
-### Services
+# Services
     // To request a response from the service
     case class Request(service: String,
                    attributes: SPAttributes,
