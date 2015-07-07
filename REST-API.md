@@ -1,43 +1,58 @@
-# REST API
+# Getting Started
+Use a REST client plugin for your browser, e.g. Advanced REST Client for Chrome.
+Set the correct target URL depending on what object you want to GET or POST.
+Set HTTP method to GET or POST depending on if you want to get or send (and get) information.
+Set the Content-Type header to application/json.
+If you're about to do a POST, copy and paste the payload JSON object (including the curly braces) into the payload section of the REST client.
+Then press SEND!
+Examples of responses are listed below, so you know briefly what response to expect on each call.
 
-Här bör vi lägga in vårt REST API
+# API Reference
+## Models
+### Get a List of Models
+path: /api/models
+method: GET
+response:
+[
+    {
+        "id": "5ccdc932-438d-4c45-b947-6dd208e31e31",
+        "name": "m2",
+        "version": 1,
+        "attributes": {
+            "time": "2015-07-07T15:10:16.970+0200"
+        }
+    }
+]
 
-### Condition:
+### Create a New Model
+path: /api/models
+method: POST
+payload:
+{
+    "name": "m2"
+}
+response:
+{
+    "id": "5ccdc932-438d-4c45-b947-6dd208e31e31"
+    "name": "m2"
+    "version": 1
+    "attributes": {
+        "time": "2015-07-07T15:10:16.970+0200"
+    }
+}
+
+
+## Condition:
     conditions: ...
     attributes {
       group: String
       kind: "preconditon" | "postcondition" | "resetcondition" 
     }
 
-### Things (We should probably change this)
+## Things 
+(We should probably change this)
     statevariable: {
       domain: [elements]  
       range: {start: Int, end: Int, step: Int}  
       boolean: Boolean
     }
-
-
-#Backend
-
-### Services
-    // To request a response from the service
-    case class Request(service: String,
-                   attributes: SPAttributes,
-                   ids: List[IDAble] = List())
-
-    // The final answer from the service
-    case class Response(ids: List[IDAble],
-                   attributes: SPAttributes)
-
-    // If the service takes longer time to answer, it should return these messages
-    // will probably incl some kind of response id for 
-    case class Progress(attributes: SPAttributes)
-
-Predefined attributes in Request:
-
-    val model: ID // The model id
-    val toModel: Boolean // if the result from the service should update the model
-    val toBus: Boolean // if the result from the service should be forwarded out on the message bus
-    val onlyResponse: Boolean // replies to the asker only when done (used when asking with ? )
-    val fillIDs: List[ID] // if exists and ids is empty, the items with these ids will be added 
-                          // to the request.ids instead of the complete model
