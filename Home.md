@@ -1,1 +1,0 @@
-Home of the Sequence Planner Wiki. For example, check out the useful REST API reference.

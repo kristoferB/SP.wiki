@@ -1,0 +1,1 @@
+Sequence planner is a micro service architecture with a focus on supporting the development and execution of automation systems.
